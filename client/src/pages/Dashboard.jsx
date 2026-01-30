@@ -124,7 +124,6 @@ const Dashboard = () => {
               </div>
             </div>
 
-            {/* Focus Time Display */}
             <div className="bg-white border border-gray-200 rounded-xl p-8 shadow-sm flex flex-col items-center justify-center">
               <div className="flex justify-between w-full mb-6">
                 <h2 className="text-2xl font-bold">Focus Time</h2>
