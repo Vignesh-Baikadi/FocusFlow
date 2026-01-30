@@ -1,0 +1,24 @@
+/* Only apply these inside dashboard */
+.dashboard-wrapper,
+.dashboard-wrapper * {
+  /* Reset or override conflicting rules here if needed */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Example: if login has a different font or bg */
+.dashboard-wrapper {
+  font-family: 'Inter', system-ui, sans-serif !important;
+  background-color: #f9fafb !important;
+}
+
+/* Prevent login's centering or full-screen rules from leaking */
+.dashboard-wrapper .min-h-screen {
+  min-height: 100vh !important;
+}
+
+/* Fix sidebar bg if login overrides it */
+.dashboard-wrapper aside {
+  background-color: #000 !important;
+}
